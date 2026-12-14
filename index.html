@@ -1,23 +1,146 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Sayna Arora | Resume</title>
-    <style>
-        body {
-            margin: 0;
-            background: #111;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        iframe {
-            width: 100%;
-            height: 100vh;
-            border: none;
-        }
-    </style>
+<title>Sayna Arora | Portfolio</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+}
+
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #20b2aa;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero span {
+    color: #20b2aa;
+}
+
+.hero p {
+    color: #b8c2d1;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #20b2aa;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.resume {
+    padding: 30px 8%;
+    text-align: center;
+}
+
+.resume h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.resume iframe {
+    width: 100%;
+    height: 1100px;
+    border: none;
+    border-radius: 10px;
+    background: white;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #aab4c3;
+}
+
+@media(max-width:600px) {
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .resume {
+        padding: 20px 4%;
+    }
+
+    .resume iframe {
+        height: 900px;
+    }
+
+}
+
+</style>
 </head>
+
 <body>
 
-<iframe src="sayna_resume.pdf"></iframe>
+<header>
+    <div class="logo">SAYNA.</div>
+</header>
+
+<section class="hero">
+
+    <h1>Hello, I'm <span>Sayna Arora</span></h1>
+
+    <p>
+        B.E. Computer Science Engineering
+        <br>
+        Artificial Intelligence / Future Technology
+    </p>
+
+    <a href="sayna_resume.pdf"
+       download class="btn">
+       Download My Resume
+    </a>
+
+</section>
+
+<section class="resume">
+
+    <h2>My Resume</h2>
+
+    <iframe src="sayna_resume.pdf">
+    </iframe>
+
+</section>
+
+<footer>
+    © 2026 Sayna Arora | Personal Portfolio
+</footer>
 
 </body>
 </html>
